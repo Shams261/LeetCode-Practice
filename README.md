@@ -81,6 +81,7 @@ Happy Coding! 👨‍💻
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shams261/LeetCode-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Shams261/LeetCode-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Shams261/LeetCode-Practice/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Shams261/LeetCode-Practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Shams261/LeetCode-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Shams261/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Shams261/LeetCode-Practice/tree/master/0238-product-of-array-except-self) |
@@ -150,6 +151,7 @@ Happy Coding! 👨‍💻
 | [0007-reverse-integer](https://github.com/Shams261/LeetCode-Practice/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Shams261/LeetCode-Practice/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Shams261/LeetCode-Practice/tree/master/0048-rotate-image) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Shams261/LeetCode-Practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/Shams261/LeetCode-Practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Shams261/LeetCode-Practice/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Shams261/LeetCode-Practice/tree/master/0509-fibonacci-number) |
@@ -261,6 +263,7 @@ Happy Coding! 👨‍💻
 | ------- |
 | [0020-valid-parentheses](https://github.com/Shams261/LeetCode-Practice/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/Shams261/LeetCode-Practice/tree/master/0143-reorder-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Shams261/LeetCode-Practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Shams261/LeetCode-Practice/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Shams261/LeetCode-Practice/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Shams261/LeetCode-Practice/tree/master/0232-implement-queue-using-stacks) |
