@@ -94,6 +94,7 @@ Happy Coding! 👨‍💻
 | [0540-single-element-in-a-sorted-array](https://github.com/Shams261/LeetCode-Practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Shams261/LeetCode-Practice/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0704-binary-search](https://github.com/Shams261/LeetCode-Practice/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/Shams261/LeetCode-Practice/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shams261/LeetCode-Practice/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0912-sort-an-array](https://github.com/Shams261/LeetCode-Practice/tree/master/0912-sort-an-array) |
 | [1146-snapshot-array](https://github.com/Shams261/LeetCode-Practice/tree/master/1146-snapshot-array) |
@@ -271,6 +272,7 @@ Happy Coding! 👨‍💻
 | [0232-implement-queue-using-stacks](https://github.com/Shams261/LeetCode-Practice/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Shams261/LeetCode-Practice/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Shams261/LeetCode-Practice/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/Shams261/LeetCode-Practice/tree/master/0739-daily-temperatures) |
 | [1021-remove-outermost-parentheses](https://github.com/Shams261/LeetCode-Practice/tree/master/1021-remove-outermost-parentheses) |
 ## Design
 |  |
@@ -371,4 +373,5 @@ Happy Coding! 👨‍💻
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Shams261/LeetCode-Practice/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/Shams261/LeetCode-Practice/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
